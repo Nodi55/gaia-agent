@@ -42,4 +42,4 @@ python submit.py    # shows the answers and submits them after you type yes
 - The course link for attached files was broken, so the files come from the official GAIA dataset.
 - The agent once searched for leaked answers, so I blocked those pages and ran every question again.
 
-Built while learning, with help from an AI assistant (Claude).
+Built while learning.
