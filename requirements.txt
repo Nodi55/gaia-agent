@@ -1,0 +1,9 @@
+smolagents[litellm]
+beautifulsoup4
+ddgs
+huggingface_hub
+markdownify
+openpyxl
+pandas
+pypdf
+requests
